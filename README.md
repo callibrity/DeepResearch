@@ -70,9 +70,6 @@ POSTGRES_DB=deepresearch
 # MinIO configuration
 MINIO_ROOT_USER=minioadmin
 MINIO_ROOT_PASSWORD=minioadmin
-
-# Optional: File upload size limit
-MAX_UPLOAD_SIZE_MB=50
 ```
 
 ## LLM Provider Configuration
