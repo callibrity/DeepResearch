@@ -57,7 +57,7 @@ Create a `.env` file in the root directory with the following variables:
 # LLM provider configuration
 CLAUDE_API_KEY=your_claude_api_key
 OPENAI_API_KEY=your_openai_api_key
-DEFAULT_LLM_MODEL=claude  # Set to your preferred default model
+DEFAULT_LLM_MODEL=claude  # Optional: set to your preferred default model
 
 # Embedding service
 SENTENCE_TRANSFORMER_MODEL=all-MiniLM-L6-v2  # Optional; defaults to this value
